@@ -1,0 +1,69 @@
+@options
+@packages
+@argfile
+-encoding
+'UTF-8'
+-private
+--release
+17
+-sourcepath
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java;C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'trabajonuevoDI 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'trabajonuevoDI 1.0-SNAPSHOT API'
+com.mycompany.trabajonuevodi
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Actor.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Cliente.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Pelicula.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Persona.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Serie.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/TipoClientes.java'
+'C:/Users/danie/OneDrive/Documentos/NetBeansProjects/trabajonuevoDI/src/main/java/Titulo.java'
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Actor.java = 1764143735370
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Cliente.java = 1764144029272
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Pelicula.java = 1764143750490
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Persona.java = 1764143817864
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Serie.java = 1764143804508
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\TipoClientes.java = 1764143834913
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java\Titulo.java = 1764143833250
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\src\main\java = 1764143699400
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\generated-sources\annotations = 1764834506953
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Actor.html = 1764834518240
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\allclasses-index.html = 1764834519109
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\allpackages-index.html = 1764834519133
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Cliente.html = 1764834518308
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\element-list = 1764834518710
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\help-doc.html = 1764834519249
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\index-all.html = 1764834519197
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\index.html = 1764834519065
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\jquery-ui.overrides.css = 1764834519307
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\member-search-index.js = 1764834519160
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\module-search-index.js = 1764834519149
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\overview-summary.html = 1764834519220
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\overview-tree.html = 1764834519044
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\package-search-index.js = 1764834519153
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\package-summary.html = 1764834518731
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\package-tree.html = 1764834518757
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\package-use.html = 1764834519011
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Pelicula.html = 1764834518359
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Persona.html = 1764834518418
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\script.js = 1764834519276
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\search.js = 1764834519282
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Serie.html = 1764834518469
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\stylesheet.css = 1764834519272
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\tag-search-index.js = 1764834519163
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\TipoClientes.html = 1764834518604
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\Titulo.html = 1764834518644
+C:\Users\danie\OneDrive\Documentos\NetBeansProjects\trabajonuevoDI\target\apidocs\type-search-index.js = 1764834519156
